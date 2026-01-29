@@ -1,0 +1,115 @@
+// 引入全局变量
+@import './variables.less';
+
+// 全局样式重置（替代normalize.css，轻量版）
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Microsoft YaHei', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  background-color: @bg-color-base;
+  color: @text-color-primary;
+  font-size: @font-size-sm;
+  line-height: @line-height-base;
+}
+
+// 清除浮动
+.clearfix::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+// 通用居中类
+.text-center {
+  text-align: center;
+}
+
+// 通用浮动类
+.float-left {
+  float: left;
+}
+
+.float-right {
+  float: right;
+}
+
+// 通用边距类
+.mt-xs { margin-top: @spacing-xs; }
+.mt-sm { margin-top: @spacing-sm; }
+.mt-md { margin-top: @spacing-md; }
+.mt-lg { margin-top: @spacing-lg; }
+.mt-xl { margin-top: @spacing-xl; }
+
+.mb-xs { margin-bottom: @spacing-xs; }
+.mb-sm { margin-bottom: @spacing-sm; }
+.mb-md { margin-bottom: @spacing-md; }
+.mb-lg { margin-bottom: @spacing-lg; }
+.mb-xl { margin-bottom: @spacing-xl; }
+
+.ml-xs { margin-left: @spacing-xs; }
+.ml-sm { margin-left: @spacing-sm; }
+.ml-md { margin-left: @spacing-md; }
+.ml-lg { margin-left: @spacing-lg; }
+.ml-xl { margin-left: @spacing-xl; }
+
+.mr-xs { margin-right: @spacing-xs; }
+.mr-sm { margin-right: @spacing-sm; }
+.mr-md { margin-right: @spacing-md; }
+.mr-lg { margin-right: @spacing-lg; }
+.mr-xl { margin-right: @spacing-xl; }
+
+// 通用内边距类
+.pt-xs { padding-top: @spacing-xs; }
+.pt-sm { padding-top: @spacing-sm; }
+.pt-md { padding-top: @spacing-md; }
+.pt-lg { padding-top: @spacing-lg; }
+.pt-xl { padding-top: @spacing-xl; }
+
+.pb-xs { padding-bottom: @spacing-xs; }
+.pb-sm { padding-bottom: @spacing-sm; }
+.pb-md { padding-bottom: @spacing-md; }
+.pb-lg { padding-bottom: @spacing-lg; }
+.pb-xl { padding-bottom: @spacing-xl; }
+
+// 通用边框类
+.border-base {
+  border: 1px solid @border-color-base;
+}
+
+.border-bottom-base {
+  border-bottom: 1px solid @border-color-base;
+}
+
+// 通用卡片样式（对齐Antd Card）
+.card-common {
+  background: @bg-color-white;
+  border-radius: @border-radius-md;
+  box-shadow: @shadow-sm;
+  border: 1px solid @border-color-base;
+}
+
+// 解决Antd组件局部样式问题
+:deep(.ant-table) {
+  border-radius: @border-radius-md;
+  overflow: hidden;
+}
+
+:deep(.ant-card) {
+  border-radius: @border-radius-md;
+  box-shadow: @shadow-sm;
+}
+
+:deep(.ant-btn) {
+  border-radius: @border-radius-sm;
+}
+
+:deep(.ant-input) {
+  border-radius: @border-radius-sm;
+}

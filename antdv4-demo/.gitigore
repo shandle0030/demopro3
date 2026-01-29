@@ -1,0 +1,60 @@
+# 依赖包（Node.js）
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# 打包文件（Vite构建）
+dist/
+build/
+*.zip
+*.tar.gz
+
+# 环境变量文件（敏感信息/环境配置）
+.env
+.env.*
+!.env.example
+
+# 日志文件
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# 编辑器/IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store # Mac系统隐藏文件
+Thumbs.db # Windows系统缩略图缓存
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.temp
+
+# 缓存文件
+.cache/
+.npm/
+.yarn/
+.pnp/
+
+# 测试文件/报告
+coverage/
+test-results/
+*.coverage
+
+# 前端本地存储缓存
+localStorage/
+sessionStorage/
+
+# 自定义配置（项目本地修改）
+custom.config.js
+custom.style.less
+
+# 构建临时文件
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
