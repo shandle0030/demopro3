@@ -5,7 +5,7 @@ import { createPinia } from 'pinia'
 // 引入 Ant Design Vue 4.2.6 核心库
 import Antd from 'ant-design-vue'
 // 引入 Antd 全局样式（4.x 统一入口）
-//import 'ant-design-vue/dist/antd.css'
+import 'ant-design-vue/dist/reset.css'
 // import 'ant-design-vue/dist/antd/style/css'
 // 按需引入常用图标（4.x 必须按需引入，减少体积）
 import {

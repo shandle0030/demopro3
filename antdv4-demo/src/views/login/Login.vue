@@ -1,6 +1,6 @@
 <template>
   <div class="login-page">
-    <a-card class="login-card" title="Antd Vue 4.2.6 演示项目 - 登录" bordered>
+    <a-card class="login-card" title="学生资助管理系统 - 登录" bordered>
       <a-form
         :model="form"
         :rules="rules"
